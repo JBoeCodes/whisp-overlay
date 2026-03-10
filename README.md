@@ -59,6 +59,10 @@ Trigger dictation with the `dictate` command, or bind it to a keyboard shortcut:
 dictate  # toggle recording on/off
 ```
 
+## Known Issues
+
+- **Evaluation warning during build**: You may see a warning like `evaluation warning: No output hash provided for git+https://codeberg.org/madjinn/whisper-rs.git?branch=whisp-away#...` during `nixos-rebuild`. This is harmless and comes from upstream [whisp-away](https://github.com/madjinn/whisp-away) — its cargo vendoring fetches a git dependency without a `narHash`. It does not affect the build.
+
 ## Acknowledgments
 
 This project is a GUI frontend for **[whisp-away](https://github.com/madjinn/whisp-away)** by **[Martin Thoren](https://github.com/madjinn)**, which does all the heavy lifting — local speech recognition powered by OpenAI Whisper models with GPU acceleration. whisp-away is licensed under the [MIT License](https://github.com/madjinn/whisp-away/blob/main/LICENSE).
